@@ -5,10 +5,12 @@
 
 # Hi, I'm Thamidu Keshan 👋
 
-I'm an IT & Management undergraduate at the **University of Moratuwa**. I build web apps with React and Spring, and I also work on IoT projects.
+I'm an IT & Management undergraduate at the **University of Moratuwa**. I build full-stack web apps with React, Next.js, Spring and Node.js, and I also work on IoT projects.
 
 **Languages:** Java, JavaScript, Python, Rust, C<br>
-**Frameworks:** React, Next.js, Spring
+**Frontend:** React<br>
+**Backend:** Spring, Node.js, Express<br>
+**Full stack:** Next.js
 
 ## Featured projects
 
