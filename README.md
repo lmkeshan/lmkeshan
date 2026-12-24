@@ -1,16 +1,23 @@
-## Hi there 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dark.svg">
+  <img src="light.svg" width="100%" alt="Terminal-style profile card for Thamidu Keshan, IT and Management undergraduate at the University of Moratuwa">
+</picture>
 
-<!--
-**lmkeshan/lmkeshan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Thamidu Keshan 👋
 
-Here are some ideas to get you started:
+I'm an IT & Management undergraduate at the **University of Moratuwa**. I build web apps with React and Spring, and I also work on IoT projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Languages:** Java, JavaScript, Python, Rust, C<br>
+**Frameworks:** React, Next.js, Spring
+
+## Featured projects
+
+| Project | What it is | Main tech |
+| --- | --- | --- |
+| [CertiChain](https://github.com/lmkeshan/cert-system-frontend) ([live site](https://certfront.netlify.app/)) | Web3 app for issuing and verifying certificates | React, Tailwind CSS, Ethers |
+| [ROVEX-1](https://github.com/lmkeshan/Rovex-1) | IoT rover with wireless control and obstacle detection, built as a group project | ESP32, LoRa, C++ |
+| [Nexus 3D](https://github.com/lmkeshan/nexus-3d) | Interactive web app with a 3D car model | React, Vite |
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/thamidu-keshan-47166b356) · [Portfolio](https://lmkeshan.github.io/Portfolio-1-/)
